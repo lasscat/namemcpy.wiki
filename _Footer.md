@@ -30,3 +30,11 @@ will return true or false
 ```
 false
 ```
+
+
+# Cape Usages
+
+## getCapeUsers(capeid)
+This function will get all users using a cape via scraping the website. Enter the capeid, or cape hash at the end of the url.
+![](https://i.imgur.com/JPk51Rw.png)
+

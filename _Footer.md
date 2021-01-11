@@ -38,3 +38,14 @@ false
 This function will get all users using a cape via scraping the website. Enter the capeid, or cape hash at the end of the url.
 ![](https://i.imgur.com/JPk51Rw.png)
 
+### example
+```
+test = namepy()
+example = test.getCapeUsers(capeid='d3c7ac835b24eb29')
+print(example)
+```
+
+### output
+```
+akronman1
+```

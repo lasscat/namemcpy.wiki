@@ -1,3 +1,5 @@
 Welcome to the namemcpy wiki!
 
-This is a wip
+Please take note that this wiki is still a work in progress
+
+[Server Usages (documentation)](https://github.com/lasscat/namemcpy/wiki/Server-Usages)

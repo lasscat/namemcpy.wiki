@@ -7,11 +7,11 @@ Please not this does not use scraping and uses there api. This just lens the uui
 ### example
 ```
 test = namepy()
-example = test.serverLikeNumber(server='mc.hypixel.net')
+example = test.serverLikeNumber(server='mc.hypixel.net') #for server you can do any server ip
 print(example)
 ```
 ### output
-will return a int for how many people are liking the server
+Will return a int for how many people are liking the server.
 ```
 101
 ```
@@ -26,7 +26,7 @@ example = test.verifyLike(server='mc.hypixel.net', username='lasscat') #keep in 
 print(example)
 ```
 ### output
-will return true or false
+Will return true or false.
 ```
 false
 ```
@@ -41,7 +41,7 @@ This function will get all users using a cape via scraping the website. Enter th
 ### example
 ```
 test = namepy()
-example = test.getCapeUsers(capeid='d3c7ac835b24eb29')
+example = test.getCapeUsers(capeid='d3c7ac835b24eb29') # you cause any cape hash!
 print(example)
 ```
 
@@ -51,7 +51,7 @@ akronman1
 ```
 
 ## capeUserNumber(capeid)
-This function will get all users of a cape via scraping the website and then outputting the number of people using the cape. Capeid, or cape hash found at the end of the url
+This function will get all users of a cape via scraping the website and then outputting the number of people using the cape. Capeid, or cape hash found at the end of the url.
 ![](https://i.imgur.com/JPk51Rw.png)
 
 ### example
